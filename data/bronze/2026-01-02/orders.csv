@@ -1,0 +1,15 @@
+order_id,customer_id,order_date,status,channel,file_date
+1013,113,2026-01-02,completed,app,2026-01-02
+1014,125,2026-01-02,completed,store,2026-01-02
+1015,146,2026-01-02,completed,store,2026-01-02
+1016,154,2026-01-02,completed,store,2026-01-02
+1017,123,2026-01-02,completed,web,2026-01-02
+1018,190,2026-01-02,completed,store,2026-01-02
+1019,173,2026-01-02,completed,app,2026-01-02
+1020,191,2026-01-02,completed,app,2026-01-02
+1021,47,2026-01-02,completed,app,2026-01-02
+1022,190,2026-01-02,completed,app,2026-01-02
+1023,117,2026-01-02,completed,web,2026-01-02
+1024,186,2026-01-02,completed,web,2026-01-02
+3,71,2025-04-21,cancelled,store,2026-01-02
+4,14,2025-05-21,cancelled,store,2026-01-02
